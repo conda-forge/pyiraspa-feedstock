@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyiraspa
-  version: "0.1.0"
+  version: "0.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 77c671d1edbdab9c3a9aa7cafb934c8c51ef8216f7dd2fc3e819625252e67d27
+  sha256: 79bffb71b315ca534ed5cc8fc093da3b6dc309abb9db7a1008771053fe61bd6e
 
 build:
   number: 0
